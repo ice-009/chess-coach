@@ -1,6 +1,10 @@
-# ChessCoach
+# ChessCoach · Stockfish game analysis and chess puzzles
 
-A local chess training app: review your chess.com games with Stockfish, learn openings and fundamentals, study master games, and solve puzzles made from your own mistakes.
+[Open ChessCoach](https://chess-coach-psi-tawny.vercel.app/) · [Set up offline study](#offline-on-your-ipad-or-android-phone-eg-on-a-flight)
+
+Review a Chess.com game in your browser, find a missed tactic with Stockfish and turn the position into a puzzle. Practise openings and revisit mistakes between games.
+
+**Choose where to play.** The hosted app runs Stockfish through WebAssembly. Run locally to build a master-game database or enable optional Claude analysis with your own key.
 
 ## Run it
 
